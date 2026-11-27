@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import { DotLottieReact } from "@lottiefiles/dotlottie-react";
+// import { DotLottieReact } from "@lottiefiles/dotlottie-react";
 
 import Sidebar from "../components/Sidebar";
 

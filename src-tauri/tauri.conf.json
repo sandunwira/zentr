@@ -19,6 +19,7 @@
 			{
 				"title": "Zentr",
 				"label": "main",
+				"dragDropEnabled": false,
 				"fullscreen": true,
 				"focusable": true,
 				"focus": true,
@@ -32,7 +33,8 @@
 		"active": true,
 		"publisher": "Zentr Project",
 		"copyright": "© Zentr Project",
-		"category": "Utility",
+		"category": "Entertainment",
+		"homepage": "https://github.com/sandunwira/zentr",
 		"longDescription": "Zentr",
 		"shortDescription": "Zentr is a native Windows app for unified homelab monitoring, control, and automation.",
 		"license": "MIT",
